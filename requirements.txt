@@ -1,0 +1,9 @@
+gpxpy
+rasterio
+shapely
+geopandas
+numpy
+Pillow
+requests
+mgrs
+python-dotenv

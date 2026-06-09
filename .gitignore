@@ -1,0 +1,44 @@
+# Entorno virtual
+venv/
+virtual-env/
+virtual-env*/
+.env/
+.env
+
+# Archivos de configuración sensibles
+*.env
+*.ini
+*.cfg
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Datos pesados
+data/
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+
+# Salidas generadas
+*-mapa_con_ruta.tif
+*-mapa_con_ruta.png
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
